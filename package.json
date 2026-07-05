@@ -1,0 +1,14 @@
+{
+  "name": "discord-2v2-battle-bot",
+  "version": "1.0.0",
+  "description": "Discord 2v2 Battle of Brains bot in Somali using Node.js",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.2",
+    "dotenv": "^16.4.2"
+  }
+}
